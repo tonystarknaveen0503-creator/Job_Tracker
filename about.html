@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobTrackr | About</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">JT</div><div><p class="eyebrow">Career cockpit</p><h2>JobTrackr</h2></div></div>
+      <nav class="nav nav-long">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="applications.html">Applications</a>
+        <a href="add-application.html">Add Application</a>
+        <a href="application-details.html">Application Details</a>
+        <a href="interview-schedule.html">Interview Schedule</a>
+        <a href="status-tracker.html">Status Tracker</a>
+        <a href="notes.html">Notes</a>
+        <a href="notifications.html">Notifications</a>
+        <a href="reports.html">Reports</a>
+        <a href="settings.html">Settings</a>
+        <a href="help.html">Help</a>
+        <a href="about.html" class="active">About</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <section class="hero compact animate-rise">
+        <div>
+          <p class="eyebrow">About the project</p>
+          <h1>A lightweight job application tracker.</h1>
+          <p class="hero-copy">This project helps job seekers organize applications, interviews, notes, alerts, and reports with a clear browser-based workflow.</p>
+        </div>
+        <div class="hero-panel">
+          <div class="user-chip"><span class="avatar">U</span><div><strong id="userName">User</strong><p>Local-first experience</p></div></div>
+          <button onclick="logout()" class="logout-btn" type="button">Log out</button>
+        </div>
+      </section>
+      <section class="panel animate-rise delay-1">
+        <div class="section-head"><div><p class="eyebrow">Overview</p><h2>Why JobTrackr exists</h2></div></div>
+        <div class="content-grid">
+          <article class="info-card"><h3>Problem</h3><p>Job seekers apply through multiple platforms and often lose track of application status, follow-ups, and interview schedules.</p></article>
+          <article class="info-card"><h3>Solution</h3><p>JobTrackr centralizes roles, statuses, notes, settings, and reports in one responsive workspace using only HTML, CSS, and JavaScript.</p></article>
+          <article class="info-card"><h3>Highlights</h3><p>The app now includes live validation, new productivity pages, animations, mobile layouts, and local storage persistence.</p></article>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

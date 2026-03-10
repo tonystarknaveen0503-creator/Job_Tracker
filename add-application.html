@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobTrackr | Add Application</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">JT</div><div><p class="eyebrow">Career cockpit</p><h2>JobTrackr</h2></div></div>
+      <nav class="nav nav-long">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="applications.html">Applications</a>
+        <a href="add-application.html" class="active">Add Application</a>
+        <a href="application-details.html">Application Details</a>
+        <a href="interview-schedule.html">Interview Schedule</a>
+        <a href="status-tracker.html">Status Tracker</a>
+        <a href="notes.html">Notes</a>
+        <a href="notifications.html">Notifications</a>
+        <a href="reports.html">Reports</a>
+        <a href="settings.html">Settings</a>
+        <a href="help.html">Help</a>
+        <a href="about.html">About</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <section class="hero compact animate-rise">
+        <div>
+          <p class="eyebrow">Application form</p>
+          <h1>Add or edit a job application.</h1>
+          <p class="hero-copy">Every field validates live, works on mobile, and keeps your pipeline clean.</p>
+        </div>
+        <div class="hero-panel">
+          <div class="user-chip"><span class="avatar">U</span><div><strong id="userName">User</strong><p>Profile synced locally</p></div></div>
+          <button onclick="logout()" class="logout-btn" type="button">Log out</button>
+        </div>
+      </section>
+      <section class="form-layout">
+        <article class="panel animate-rise delay-1">
+          <div class="section-head"><div><p class="eyebrow">Application details</p><h2>Role information</h2></div></div>
+          <form id="jobForm" class="job-form" novalidate>
+            <div class="field-grid">
+              <div class="field-group"><label for="company">Company name</label><input type="text" id="company" name="company" placeholder="Ex: Indeed" maxlength="50"><small class="error" id="companyError"></small></div>
+              <div class="field-group"><label for="role">Job role</label><input type="text" id="role" name="role" placeholder="Ex: Frontend Developer" maxlength="60"><small class="error" id="roleError"></small></div>
+            </div>
+            <div class="field-grid">
+              <div class="field-group"><label for="status">Application status</label><select id="status" name="status"><option value="">Select status</option><option value="Applied">Applied</option><option value="Interview">Interview</option><option value="Offer">Offer</option><option value="Rejected">Rejected</option></select><small class="error" id="statusError"></small></div>
+              <div class="field-group"><label for="location">Location</label><input type="text" id="location" name="location" placeholder="Ex: Bengaluru / Remote" maxlength="50"><small class="error" id="locationError"></small></div>
+            </div>
+            <div class="field-grid">
+              <div class="field-group"><label for="salary">Expected salary</label><input type="text" id="salary" name="salary" placeholder="Ex: 12 LPA"><small class="error" id="salaryError"></small></div>
+              <div class="field-group"><label for="appliedDate">Applied date</label><input type="date" id="appliedDate" name="appliedDate"><small class="error" id="appliedDateError"></small></div>
+            </div>
+            <div class="field-group"><label for="notes">Notes</label><textarea id="notes" name="notes" rows="4" placeholder="Interview rounds, recruiter notes, preparation topics..."></textarea><small class="error" id="notesError"></small></div>
+            <div class="form-actions"><button type="submit" class="primary-btn">Save application</button><a href="applications.html" class="secondary-link">View all applications</a></div>
+          </form>
+        </article>
+        <aside class="panel form-aside animate-rise delay-2">
+          <p class="eyebrow">Validation guide</p>
+          <h2>What this form checks</h2>
+          <ul class="spotlight-list">
+            <li>Company and role need meaningful names, not single letters.</li>
+            <li>Status must be selected before saving the record.</li>
+            <li>Applied date cannot be set in the future.</li>
+            <li>Location, salary, and notes stay optional but still validate for length.</li>
+          </ul>
+        </aside>
+      </section>
+    </main>
+  </div>
+  <div id="successModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <div class="success-mark">OK</div>
+      <h3>Application saved</h3>
+      <p>Your tracker has been updated successfully.</p>
+      <button onclick="closeModal()" class="primary-btn" type="button">Continue</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

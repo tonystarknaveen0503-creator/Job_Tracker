@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobTrackr | Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">JT</div><div><p class="eyebrow">Career cockpit</p><h2>JobTrackr</h2></div></div>
+      <nav class="nav nav-long">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="applications.html">Applications</a>
+        <a href="add-application.html">Add Application</a>
+        <a href="application-details.html">Application Details</a>
+        <a href="interview-schedule.html">Interview Schedule</a>
+        <a href="status-tracker.html">Status Tracker</a>
+        <a href="notes.html" class="active">Notes</a>
+        <a href="notifications.html">Notifications</a>
+        <a href="reports.html">Reports</a>
+        <a href="settings.html">Settings</a>
+        <a href="help.html">Help</a>
+        <a href="about.html">About</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <section class="hero compact animate-rise">
+        <div>
+          <p class="eyebrow">Notes</p>
+          <h1>Capture recruiter and interview notes.</h1>
+          <p class="hero-copy">Keep important reminders, talking points, and feedback in a searchable space with basic validation.</p>
+        </div>
+      </section>
+      <section class="form-layout">
+        <article class="panel animate-rise delay-1">
+          <div class="section-head"><div><p class="eyebrow">New note</p><h2>Save a note</h2></div></div>
+          <form id="noteForm" class="job-form" novalidate>
+            <div class="field-grid">
+              <div class="field-group"><label for="noteTitle">Title</label><input id="noteTitle" type="text" placeholder="Ex: Round 2 feedback"><small class="error" id="noteTitleError"></small></div>
+              <div class="field-group"><label for="noteCompany">Company</label><input id="noteCompany" type="text" placeholder="Ex: Indeed"><small class="error" id="noteCompanyError"></small></div>
+            </div>
+            <div class="field-group"><label for="noteContent">Note content</label><textarea id="noteContent" rows="5" placeholder="Write detailed notes, feedback, or prep points here..."></textarea><small class="error" id="noteContentError"></small></div>
+            <div class="form-actions"><button type="submit" class="primary-btn">Save note</button></div>
+          </form>
+        </article>
+        <article class="panel animate-rise delay-2">
+          <div class="section-head"><div><p class="eyebrow">Saved notes</p><h2>Recent entries</h2></div></div>
+          <div id="notesList" class="stack-list"></div>
+          <p id="notesEmpty" class="empty-state hidden">No notes added yet.</p>
+        </article>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobTrackr | Applications</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">JT</div><div><p class="eyebrow">Career cockpit</p><h2>JobTrackr</h2></div></div>
+      <nav class="nav nav-long">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="applications.html" class="active">Applications</a>
+        <a href="add-application.html">Add Application</a>
+        <a href="application-details.html">Application Details</a>
+        <a href="interview-schedule.html">Interview Schedule</a>
+        <a href="status-tracker.html">Status Tracker</a>
+        <a href="notes.html">Notes</a>
+        <a href="notifications.html">Notifications</a>
+        <a href="reports.html">Reports</a>
+        <a href="settings.html">Settings</a>
+        <a href="help.html">Help</a>
+        <a href="about.html">About</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <section class="hero compact animate-rise">
+        <div>
+          <p class="eyebrow">Applications</p>
+          <h1>Manage your full pipeline.</h1>
+          <p class="hero-copy">Search, filter, review, export, and update applications from one responsive workspace.</p>
+        </div>
+        <div class="hero-panel">
+          <div class="user-chip"><span class="avatar">U</span><div><strong id="userName">User</strong><p>Application manager</p></div></div>
+          <button onclick="logout()" class="logout-btn" type="button">Log out</button>
+        </div>
+      </section>
+      <section class="panel animate-rise delay-1">
+        <div class="section-head section-stack">
+          <div><p class="eyebrow">Fast search</p><h2>Find roles instantly</h2></div>
+          <div class="toolbar">
+            <input type="text" id="searchInput" class="search-input" placeholder="Search by company, role, or status">
+            <button id="exportCsvBtn" class="secondary-link" type="button">Export CSV</button>
+            <a class="primary-link" href="add-application.html">Add application</a>
+          </div>
+        </div>
+        <div class="filter-bar">
+          <button type="button" class="filter-chip active" data-status="All">All</button>
+          <button type="button" class="filter-chip" data-status="Applied">Applied</button>
+          <button type="button" class="filter-chip" data-status="Interview">Interview</button>
+          <button type="button" class="filter-chip" data-status="Offer">Offer</button>
+          <button type="button" class="filter-chip" data-status="Rejected">Rejected</button>
+          <span id="resultsCount" class="results-count"></span>
+        </div>
+        <div class="table-wrap">
+          <table class="app-table">
+            <thead><tr><th>Company</th><th>Role</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody id="applicationList"></tbody>
+          </table>
+        </div>
+        <div id="applicationCards" class="application-cards"></div>
+        <p id="emptyState" class="empty-state hidden">No applications match your search yet.</p>
+      </section>
+    </main>
+  </div>
+  <div id="deleteModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <div class="danger-mark">!</div>
+      <h3>Delete this application?</h3>
+      <p>This action removes the job record from your tracker.</p>
+      <div class="modal-actions">
+        <button id="confirmDeleteBtn" class="primary-btn" type="button">Delete</button>
+        <button id="cancelDeleteBtn" class="secondary-link" type="button">Cancel</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

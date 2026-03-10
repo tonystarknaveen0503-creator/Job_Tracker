@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobTrackr | Settings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">JT</div><div><p class="eyebrow">Career cockpit</p><h2>JobTrackr</h2></div></div>
+      <nav class="nav nav-long">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="applications.html">Applications</a>
+        <a href="add-application.html">Add Application</a>
+        <a href="application-details.html">Application Details</a>
+        <a href="interview-schedule.html">Interview Schedule</a>
+        <a href="status-tracker.html">Status Tracker</a>
+        <a href="notes.html">Notes</a>
+        <a href="notifications.html">Notifications</a>
+        <a href="reports.html">Reports</a>
+        <a href="settings.html" class="active">Settings</a>
+        <a href="help.html">Help</a>
+        <a href="about.html">About</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <section class="hero compact animate-rise">
+        <div>
+          <p class="eyebrow">Settings</p>
+          <h1>Manage your job search preferences.</h1>
+          <p class="hero-copy">Your settings are saved locally and validated before being applied.</p>
+        </div>
+      </section>
+      <section class="form-layout">
+        <article class="panel animate-rise delay-1">
+          <div class="section-head"><div><p class="eyebrow">Preferences</p><h2>Tracker settings</h2></div></div>
+          <form id="settingsForm" class="job-form" novalidate>
+            <div class="field-grid">
+              <div class="field-group"><label for="settingsEmail">Notification email</label><input id="settingsEmail" type="email" placeholder="name@example.com"><small class="error" id="settingsEmailError"></small></div>
+              <div class="field-group"><label for="settingsReminderDays">Reminder days</label><input id="settingsReminderDays" type="number" min="1" max="30" placeholder="3"><small class="error" id="settingsReminderDaysError"></small></div>
+            </div>
+            <div class="field-grid">
+              <div class="field-group"><label for="settingsTheme">Theme preference</label><select id="settingsTheme"><option value="">Select theme</option><option value="Light">Light</option><option value="Dark">Dark</option><option value="System">System</option></select><small class="error" id="settingsThemeError"></small></div>
+              <div class="field-group"><label for="settingsWeeklySummary">Weekly summary</label><select id="settingsWeeklySummary"><option value="">Select option</option><option value="Enabled">Enabled</option><option value="Disabled">Disabled</option></select><small class="error" id="settingsWeeklySummaryError"></small></div>
+            </div>
+            <div class="form-actions"><button type="submit" class="primary-btn">Save settings</button></div>
+          </form>
+        </article>
+        <article class="panel animate-rise delay-2">
+          <div class="section-head"><div><p class="eyebrow">Current config</p><h2>Saved preferences</h2></div></div>
+          <div id="settingsSummary" class="details-list"></div>
+        </article>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

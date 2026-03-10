@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobTrackr | Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">JT</div>
+        <div><p class="eyebrow">Career cockpit</p><h2>JobTrackr</h2></div>
+      </div>
+      <nav class="nav nav-long">
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="applications.html">Applications</a>
+        <a href="add-application.html">Add Application</a>
+        <a href="application-details.html">Application Details</a>
+        <a href="interview-schedule.html">Interview Schedule</a>
+        <a href="status-tracker.html">Status Tracker</a>
+        <a href="notes.html">Notes</a>
+        <a href="notifications.html">Notifications</a>
+        <a href="reports.html">Reports</a>
+        <a href="settings.html">Settings</a>
+        <a href="help.html">Help</a>
+        <a href="about.html">About</a>
+      </nav>
+      <div class="sidebar-card">
+        <p class="eyebrow">Weekly focus</p>
+        <h3>Track every follow-up.</h3>
+        <p>Keep interviews, offers, notes, and reporting in one place with fewer missed deadlines.</p>
+      </div>
+    </aside>
+    <main class="main">
+      <section class="hero animate-rise">
+        <div>
+          <p class="eyebrow">Dashboard</p>
+          <h1>Stay on top of every application stage.</h1>
+          <p class="hero-copy">Review progress, interview load, notes, and pipeline health from one responsive dashboard.</p>
+        </div>
+        <div class="hero-panel">
+          <div class="user-chip"><span class="avatar">U</span><div><strong id="userName">User</strong><p>Active job search</p></div></div>
+          <button onclick="logout()" class="logout-btn" type="button">Log out</button>
+        </div>
+      </section>
+      <section class="welcome-card animate-rise delay-1">
+        <div>
+          <p class="eyebrow">Welcome back</p>
+          <h2>Hello, <span id="userNameWelcome"></span>.</h2>
+          <p>Use your dashboard to monitor progress, prepare interviews, and keep momentum across every role.</p>
+        </div>
+        <a class="primary-link" href="add-application.html">Add a new application</a>
+      </section>
+      <section class="stats-grid animate-rise delay-2">
+        <article class="stat-card accent-blue"><p>Total applications</p><h3 id="totalCount">0</h3><span>All active and closed entries</span></article>
+        <article class="stat-card accent-amber"><p>Interviews</p><h3 id="interviewCount">0</h3><span>Roles needing prep and follow-up</span></article>
+        <article class="stat-card accent-green"><p>Offers</p><h3 id="offerCount">0</h3><span>Positive outcomes to evaluate</span></article>
+      </section>
+      <section class="dashboard-grid">
+        <article class="panel animate-rise delay-3">
+          <div class="section-head"><div><p class="eyebrow">Pipeline view</p><h2>Status breakdown</h2></div><a class="secondary-link" href="reports.html">Open reports</a></div>
+          <div class="chart-wrap"><canvas id="jobChart" height="220"></canvas></div>
+        </article>
+        <article class="panel spotlight animate-rise delay-4">
+          <p class="eyebrow">Best practice</p>
+          <h2>Keep your search structured.</h2>
+          <ul class="spotlight-list">
+            <li>Update status immediately after every recruiter touchpoint.</li>
+            <li>Use notes to capture interview feedback and action items.</li>
+            <li>Review notifications and reports every week to spot stalls.</li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

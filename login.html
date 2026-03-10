@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobTracker | Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+  <section class="login-shell">
+    <div class="login-copy animate-rise">
+      <p class="eyebrow">JobTrackr</p>
+      <h1>Track your job search like a focused pipeline.</h1>
+      <p>Inspired by modern hiring platforms, built for clean tracking, fast editing, and strong mobile responsiveness.</p>
+      <div class="login-badges">
+        <span>Live validation</span>
+        <span>Responsive layout</span>
+        <span>Smooth animation</span>
+      </div>
+    </div>
+
+    <div class="login-container animate-rise delay-1">
+      <form id="loginForm" class="job-form" novalidate>
+        <p class="eyebrow">Welcome back</p>
+        <h2>Sign in to JobTracker</h2>
+
+        <div class="field-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="name@example.com">
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="field-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter your password">
+          <small class="error" id="passwordError"></small>
+        </div>
+
+        <label class="check-row">
+          <input type="checkbox" id="showPwd">
+          <span>Show password</span>
+        </label>
+
+        <button type="submit" class="primary-btn">Login</button>
+      </form>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

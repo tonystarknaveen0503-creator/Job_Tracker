@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobTrackr | Interview Schedule</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">JT</div><div><p class="eyebrow">Career cockpit</p><h2>JobTrackr</h2></div></div>
+      <nav class="nav nav-long">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="applications.html">Applications</a>
+        <a href="add-application.html">Add Application</a>
+        <a href="application-details.html">Application Details</a>
+        <a href="interview-schedule.html" class="active">Interview Schedule</a>
+        <a href="status-tracker.html">Status Tracker</a>
+        <a href="notes.html">Notes</a>
+        <a href="notifications.html">Notifications</a>
+        <a href="reports.html">Reports</a>
+        <a href="settings.html">Settings</a>
+        <a href="help.html">Help</a>
+        <a href="about.html">About</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <section class="hero compact animate-rise">
+        <div>
+          <p class="eyebrow">Interview schedule</p>
+          <h1>Plan every interview clearly.</h1>
+          <p class="hero-copy">Save interview dates, format, and preparation notes with validation for required schedule data.</p>
+        </div>
+        <div class="hero-panel"><button onclick="logout()" class="logout-btn" type="button">Log out</button></div>
+      </section>
+      <section class="form-layout">
+        <article class="panel animate-rise delay-1">
+          <div class="section-head"><div><p class="eyebrow">New interview</p><h2>Schedule a round</h2></div></div>
+          <form id="interviewForm" class="job-form" novalidate>
+            <div class="field-grid">
+              <div class="field-group"><label for="interviewCompany">Company</label><input id="interviewCompany" type="text" placeholder="Ex: Indeed"><small class="error" id="interviewCompanyError"></small></div>
+              <div class="field-group"><label for="interviewRole">Role</label><input id="interviewRole" type="text" placeholder="Ex: Frontend Developer"><small class="error" id="interviewRoleError"></small></div>
+            </div>
+            <div class="field-grid">
+              <div class="field-group"><label for="interviewDate">Interview date</label><input id="interviewDate" type="date"><small class="error" id="interviewDateError"></small></div>
+              <div class="field-group"><label for="interviewTime">Time</label><input id="interviewTime" type="time"><small class="error" id="interviewTimeError"></small></div>
+            </div>
+            <div class="field-grid">
+              <div class="field-group"><label for="interviewMode">Mode</label><select id="interviewMode"><option value="">Select mode</option><option value="Online">Online</option><option value="Phone">Phone</option><option value="On-site">On-site</option></select><small class="error" id="interviewModeError"></small></div>
+              <div class="field-group"><label for="interviewRound">Round</label><input id="interviewRound" type="text" placeholder="Ex: Technical Round 2"><small class="error" id="interviewRoundError"></small></div>
+            </div>
+            <div class="field-group"><label for="interviewPrep">Prep notes</label><textarea id="interviewPrep" rows="4" placeholder="Topics to revise, portfolio links, mock interview reminders..."></textarea><small class="error" id="interviewPrepError"></small></div>
+            <div class="form-actions"><button type="submit" class="primary-btn">Save interview</button></div>
+          </form>
+        </article>
+        <article class="panel animate-rise delay-2">
+          <div class="section-head"><div><p class="eyebrow">Upcoming</p><h2>Scheduled interviews</h2></div></div>
+          <div id="interviewList" class="stack-list"></div>
+          <p id="interviewEmpty" class="empty-state hidden">No interviews scheduled yet.</p>
+        </article>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

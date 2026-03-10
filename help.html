@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JobTrackr | Help</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">JT</div><div><p class="eyebrow">Career cockpit</p><h2>JobTrackr</h2></div></div>
+      <nav class="nav nav-long">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="applications.html">Applications</a>
+        <a href="add-application.html">Add Application</a>
+        <a href="application-details.html">Application Details</a>
+        <a href="interview-schedule.html">Interview Schedule</a>
+        <a href="status-tracker.html">Status Tracker</a>
+        <a href="notes.html">Notes</a>
+        <a href="notifications.html">Notifications</a>
+        <a href="reports.html">Reports</a>
+        <a href="settings.html">Settings</a>
+        <a href="help.html" class="active">Help</a>
+        <a href="about.html">About</a>
+      </nav>
+    </aside>
+    <main class="main">
+      <section class="hero compact animate-rise">
+        <div>
+          <p class="eyebrow">Help</p>
+          <h1>Get support and guidance.</h1>
+          <p class="hero-copy">Use the help form for project support and review the built-in FAQs for common workflow questions.</p>
+        </div>
+      </section>
+      <section class="form-layout">
+        <article class="panel animate-rise delay-1">
+          <div class="section-head"><div><p class="eyebrow">Support request</p><h2>Send a message</h2></div></div>
+          <form id="helpForm" class="job-form" novalidate>
+            <div class="field-grid">
+              <div class="field-group"><label for="helpName">Name</label><input id="helpName" type="text" placeholder="Your name"><small class="error" id="helpNameError"></small></div>
+              <div class="field-group"><label for="helpEmail">Email</label><input id="helpEmail" type="email" placeholder="name@example.com"><small class="error" id="helpEmailError"></small></div>
+            </div>
+            <div class="field-group"><label for="helpTopic">Topic</label><input id="helpTopic" type="text" placeholder="Ex: Export or schedule issue"><small class="error" id="helpTopicError"></small></div>
+            <div class="field-group"><label for="helpMessage">Message</label><textarea id="helpMessage" rows="5" placeholder="Describe the issue or question clearly..."></textarea><small class="error" id="helpMessageError"></small></div>
+            <div class="form-actions"><button type="submit" class="primary-btn">Send request</button></div>
+          </form>
+        </article>
+        <article class="panel animate-rise delay-2">
+          <div class="section-head"><div><p class="eyebrow">FAQ</p><h2>Common questions</h2></div></div>
+          <div class="faq-list">
+            <article class="faq-item"><h3>How is data stored?</h3><p>Everything is stored in browser local storage for a simple offline-friendly experience.</p></article>
+            <article class="faq-item"><h3>Can I edit saved applications?</h3><p>Yes. Open Applications and use Edit to move the record back into the application form.</p></article>
+            <article class="faq-item"><h3>What does Export CSV include?</h3><p>The export includes the currently filtered application list with role, status, location, salary, date, and notes.</p></article>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
